@@ -1,11 +1,11 @@
-var VERSION = '25';
+var VERSION = '26';
 
 this.addEventListener('install', function(e) {
   e.waitUntil(caches.open(VERSION).then(cache => {
     return cache.addAll([
-      '/',
-      '/index.html',
-      '/sw.js',
+      './',
+      './index.html',
+      './sw.js',
     ]);
   }))
 });
